@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+
+# local only, never push: progress screenshots, including stills from the film
+progress/
+*.zip
