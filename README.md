@@ -11,9 +11,34 @@ Robots are friends: talk to them and they give you the key to the next space. Hu
 |---|---|
 | ![Breaking a window in the P0 corridor](docs/fight.jpg) | ![The secret robot council](docs/council.jpg) |
 
-## Play
+## Install
 
-Open `license-to-peel.html` in Chrome or Firefox. It is one file and works offline.
+There is nothing to install. The whole game is one file, `license-to-peel.html`, and it runs in your browser, offline.
+
+1. Click the green **Code** button at the top of this page, then **Download ZIP**.
+2. Unzip it.
+3. Double-click `license-to-peel.html`. It opens in Chrome or Firefox.
+
+If you use git:
+
+```
+git clone https://github.com/Dadgostar/license-to-peel.git
+```
+
+Then open `license-to-peel/license-to-peel.html` in your browser.
+
+## How to play
+
+1. Pick a difficulty on the title screen: **Bachelor** (easy), **PhD Student** (normal) or **Reviewer 2** (hard). Then press **Start Mission**.
+2. Click inside the game to grab the mouse. Press **Esc** to get the mouse back. **P** pauses.
+3. Follow the yellow objective in the top left and listen to M on your earpiece.
+4. **Robots are friends.** Walk up to one and press **E** to talk. They give you the key to the next space. Your keys are listed in the top right.
+5. **Humans are not.** Hit them with the banana until they fall asleep. Peels you drop with **R** make them slip.
+6. Your battery is the bar in the bottom left. **Coffee** recharges it. Humans and some things you break also drop **paper** (ammo for weapon 2), **banana bunches** (weapon 3) and **croquetas** (grenades).
+7. When the "deadline extension" bar at the bottom is full, press **F** to slow time.
+8. If your battery runs out, you restart from the last checkpoint. At the end, rescue Agent Agustín. Asking nicely helps.
+
+### Controls
 
 | Key | Action |
 |---|---|
