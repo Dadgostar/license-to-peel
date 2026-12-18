@@ -2,6 +2,8 @@
 
 A hand-drawn first-person shooter that runs in the browser, based on the film of the 10th Agustins awards.
 
+**[▶ Play it in your browser](https://dadgostar.github.io/license-to-peel/)**: nothing to download.
+
 ![Title screen](docs/title.jpg)
 
 **Mission 1:** M (Carme Torras) sends you to the institute to rescue Agent Agustín from the evil Dr. Reachy Mini.
@@ -13,7 +15,7 @@ Robots are friends: talk to them and they give you the key to the next space. Hu
 
 ## Install
 
-There is nothing to install. The whole game is one file, `license-to-peel.html`, and it runs in your browser, offline.
+The quickest way is to [play it online](https://dadgostar.github.io/license-to-peel/). To play offline: there is nothing to install. The whole game is one file, `license-to-peel.html`, and it runs in your browser, offline.
 
 1. Click the green **Code** button at the top of this page, then **Download ZIP**.
 2. Unzip it.
